@@ -1,9 +1,9 @@
 class Bcd < Formula
   desc "CLI connection helper for BCD: Remote Computer Control MCP server"
-  homepage "https://bcd.snack-wrap.com"
-  url "https://github.com/mikey92/bcd-mcp/archive/refs/tags/v0.7.3.tar.gz"
-  sha256 "b2b82d2fe4d55c0e9073494aa7aa3db67cc5973854702bce4d09f3bf388da84d"
-  version "0.7.3"
+  homepage "https://usebcd.com"
+  url "https://github.com/mikey92/bcd-mcp/archive/refs/tags/v0.7.4.tar.gz"
+  sha256 "81bceee1adc2a6bd1b9f4e0161aa1ba8d6ba3e906361185994d95aadbce799a6"
+  version "0.7.4"
   license "MIT"
 
   depends_on "node"
@@ -15,7 +15,9 @@ class Bcd < Formula
 
   def caveats
     <<~EOS
-      To pair this Mac with your BCD account (0 open ports, starts read-only):
+      Learn more at https://usebcd.com
+
+      To pair this Mac or Linux machine with your BCD account (0 open ports, starts read-only):
         curl -fsSL https://bcd.snack-wrap.com | bash
 
       To connect ChatGPT, Cursor, VS Code, Codex, or Gemini:
